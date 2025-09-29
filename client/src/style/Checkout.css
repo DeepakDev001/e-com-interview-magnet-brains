@@ -1,0 +1,52 @@
+.checkout-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+    max-width: 400px;
+    margin-top: 20px;
+  }
+  
+  .checkout-title {
+    margin: 0 0 10px;
+    font-size: 1.5rem;
+    color: #333;
+    text-align: center;
+  }
+  
+  .checkout-total {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+  
+  .checkout-card-element {
+    border: 1px solid #ddd;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    background: #fafafa;
+  }
+  
+  .checkout-button {
+    width: 100%;
+    padding: 12px 16px;
+    background-color: #4CAF50;
+    color: #fff;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+  
+  .checkout-button:disabled {
+    background-color: #bbb;
+    cursor: not-allowed;
+  }
+  
+  .checkout-button:hover:not(:disabled) {
+    background-color: #45a049;
+  }
+  
